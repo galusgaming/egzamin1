@@ -1,0 +1,82 @@
+* {
+    font-family: Garamond, serif;
+    color: white;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: Indigo;
+    text-align: center;
+    padding: 2px;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.lewa, .prawa {
+    background-color: Indigo;
+    height: 600px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.srodkowa {
+    background-color: black;
+    height: 600px;
+    overflow-y: scroll;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+footer {
+    background-color: Indigo;
+    height: 150px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.punkty {
+    background-color: Tomato;
+    border-radius: 50%;
+    padding: 5px;
+}
+
+li {
+    padding: 5px;
+}
+
+.gra {
+    display: inline-block;
+    text-align: center;
+    padding: 3px;
+}
+
+input {
+    margin: 10px;
+    color: Indigo;
+}
+
+button {
+    color: black;
+}
+
+@media (min-width: 801px) {
+    .lewa, .prawa {
+        width: 20%;
+    }
+    .srodkowa {
+        width: 60%;
+    }
+}
+
+@media (max-width: 800px) {
+    .lewa, .srodkowa, .prawa {
+        width: 100%;
+    }
+}
